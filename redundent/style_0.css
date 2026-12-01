@@ -1,0 +1,391 @@
+
+/* =========================================================
+   GLOBAL
+   ========================================================= */
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fa;
+    color: #17202a;
+}
+
+.dashboard {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.header {
+    padding: 35px 0 20px;
+    border-bottom: 1px solid #dfe3e8;
+}
+
+.main-title {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.main-subtitle {
+    margin-top: 8px;
+    color: #5f6b76;
+    font-size: 16px;
+}
+
+.navigation {
+    display: flex;
+    gap: 28px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #4d5963;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.nav-link:hover {
+    color: #17202a;
+}
+
+.nav-link.active {
+    color: #17202a;
+    border-bottom: 2px solid #17202a;
+    padding-bottom: 6px;
+}
+
+
+/* =========================================================
+   INTRODUCTION
+   ========================================================= */
+
+.intro-section {
+    padding: 55px 0 35px;
+    max-width: 900px;
+}
+
+.section-heading {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.intro-text {
+    color: #5f6b76;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.section-description {
+    color: #68737d;
+    max-width: 900px;
+    line-height: 1.6;
+}
+
+
+/*      # ====================================================
+        # FILTERS
+        # ==================================================== */
+
+.filter-bar{
+    display : grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    padding: 55px 0 35px;
+    /* max-width: 900px; */
+} 
+ 
+
+/* =========================================================
+   KPI CARDS
+   ========================================================= */
+
+.kpi-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin: 20px 0 50px;
+}
+
+.kpi-card {
+    background: white;
+    padding: 25px;
+    border: 1px solid #e1e5e9;
+    border-radius: 10px;
+}
+
+.kpi-title {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    color: #68737d;
+}
+
+.kpi-value {
+    font-size: 30px;
+    font-weight: 700;
+    margin: 12px 0 6px;
+}
+
+.kpi-subtitle {
+    font-size: 12px;
+    color: #7a858f;
+}
+
+
+/* =========================================================
+   CHART SECTIONS
+   ========================================================= */
+
+.chart-section {
+    background: white;
+    border: 1px solid #e1e5e9;
+    border-radius: 10px;
+    padding: 30px;
+    margin-bottom: 45px;
+}
+
+.hero-section {
+    padding-bottom: 20px;
+}
+
+
+/* =========================================================
+   THREE INDICATOR CHARTS
+   ========================================================= */
+
+.indicator-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+
+/* =========================================================
+   FINDINGS
+   ========================================================= */
+
+.findings-section {
+    padding: 15px 0 50px;
+}
+
+.findings-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.finding-card {
+    background: white;
+    border: 1px solid #e1e5e9;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.finding-number {
+    font-size: 13px;
+    font-weight: 700;
+    color: #7a858f;
+}
+
+.finding-title {
+    font-size: 18px;
+    margin: 15px 0 8px;
+}
+
+.finding-text {
+    color: #68737d;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   EXPLORE
+   ========================================================= */
+
+.explore-section {
+    padding: 10px 0 60px;
+}
+
+.topics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.topic-card {
+    background: white;
+    border: 1px solid #e1e5e9;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.topic-title {
+    margin-top: 0;
+}
+
+.topic-description {
+    color: #68737d;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.explore-link {
+    text-decoration: none;
+    font-weight: 600;
+    color: #17202a;
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.dashboard-footer {
+    border-top: 1px solid #dfe3e8;
+    padding: 40px 5% 45px;
+    margin-top: 50px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+
+    background-color: #fafbfc;
+}
+
+
+/* Footer sections */
+
+.footer-section {
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Headings */
+
+.footer-heading {
+    margin: 0 0 12px;
+
+    font-size: 18px;
+    font-weight: 600;
+    color: #1f2933;
+
+    letter-spacing: -0.2px;
+}
+
+
+/* Description */
+
+.footer-text {
+    margin: 0 0 8px;
+
+    color: #68737d;
+    font-size: 13px;
+    line-height: 1.6;
+
+    max-width: 600px;
+}
+
+
+/* Links container */
+
+.footer-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    margin-top: 12px;
+}
+
+
+/* Individual links */
+
+.footer-link {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 7px 14px;
+
+    border: 1px solid #dfe3e8;
+    border-radius: 6px;
+
+    background-color: #ffffff;
+
+    color: #374151;
+    font-size: 13px;
+    font-weight: 500;
+
+    text-decoration: none;
+
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+/* Hover */
+
+.footer-link:hover {
+    background-color: #f1f5f9;
+    border-color: #b8c0c8;
+    color: #111827;
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+    .kpi-container,
+    .findings-grid,
+    .topics-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .indicator-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 650px) {
+
+    .dashboard {
+        padding: 0 18px;
+    }
+
+    .main-title {
+        font-size: 24px;
+    }
+
+    .kpi-container,
+    .findings-grid,
+    .topics-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .navigation {
+        gap: 15px;
+    }
+
+    .chart-section {
+        padding: 15px;
+    }
+}

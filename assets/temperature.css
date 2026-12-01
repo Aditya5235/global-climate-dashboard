@@ -1,0 +1,23 @@
+/* Temperature-page-only polish. The dashboard layout itself is inherited
+   from the shared assets/style.css stylesheet. */
+.temperature-dashboard .kpi-card:nth-child(1) .kpi-title::before,
+.temperature-dashboard .kpi-card:nth-child(2) .kpi-title::before,
+.temperature-dashboard .kpi-card:nth-child(4) .kpi-title::before {
+    -webkit-mask-image: url("/assets/icons/thermometer.svg");
+    mask-image: url("/assets/icons/thermometer.svg");
+}
+
+.temperature-dashboard .kpi-card:nth-child(3) .kpi-title::before {
+    -webkit-mask-image: url("/assets/icons/trend.svg");
+    mask-image: url("/assets/icons/trend.svg");
+}
+
+/* The second chart is a seasonal comparison, not an expandable scatter plot. */
+.temperature-dashboard .seasonal-section::after {
+    content: none !important;
+}
+
+.temperature-dashboard .seasonal-section .section-heading::before {
+    -webkit-mask-image: url("/assets/icons/thermometer.svg");
+    mask-image: url("/assets/icons/thermometer.svg");
+}

@@ -1,0 +1,17 @@
+/* Page-scoped icon and chart treatment; layout is inherited from style.css. */
+.emissions-dashboard .kpi-card:nth-child(1) .kpi-title::before,
+.emissions-dashboard .kpi-card:nth-child(3) .kpi-title::before,
+.emissions-dashboard .kpi-card:nth-child(4) .kpi-title::before {
+    -webkit-mask-image: url("/assets/icons/factory.svg");
+    mask-image: url("/assets/icons/factory.svg");
+}
+.emissions-dashboard .kpi-card:nth-child(2) .kpi-title::before {
+    -webkit-mask-image: url("/assets/icons/trend.svg");
+    mask-image: url("/assets/icons/trend.svg");
+}
+.emissions-dashboard .hero-section .section-heading::before,
+.emissions-dashboard .ranking-section .section-heading::before {
+    -webkit-mask-image: url("/assets/icons/factory.svg");
+    mask-image: url("/assets/icons/factory.svg");
+}
+.emissions-dashboard .ranking-section::after { content: none !important; }
