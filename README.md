@@ -126,45 +126,54 @@ Explores renewable energy adoption across countries and its development over tim
 ## 📁 Project Structure
 
 ```text
+```text
 Global-Climate-Dashboard/
+│
+├── .github/
+│   └── workflows/
+│       └── weekly_update.yml
 │
 ├── app.py
 │
-├── pages/
-│   ├── __init__.py
-│   ├── overview.py
-│   ├── temperature.py
-│   ├── atmospheric_co2.py
-│   ├── emissions.py
-│   └── renewable_energy.py
-│
 ├── assets/
-│   ├── style.css
-│   ├── temperature.css
-│   ├── atmospheric_co2.css
-│   ├── emissions.css
-│   ├── renewable_energy.css
-│   │
-│   ├── icons/
-│   │   └── SVG icons
-│   │
-│   └── images/
-│       └── Dashboard background images
 │
 ├── data/
-│   └── processed/
-│       ├── Atmos_CO₂_clean.parquet
-│       ├── clean_tempAnomaly.parquet
-│       ├── co2_emission_clean.parquet
-│       └── renewable_energy_clean.parquet
+│   ├── raw/
+│   ├── processed/
+│   │   ├── Atmos_CO₂_clean.parquet
+│   │   ├── clean_tempAnomaly.parquet
+│   │   ├── co2_emission_clean.parquet
+│   │   └── renewable_energy_clean.parquet
+│   │
+│   └── reference/
+│
+├── docs/
+│
+├── notebooks/
+│   └── eda/
+│
+├── src/
+│   └── api/
+│       ├── __init__.py
+│       ├── CO2_emission.py
+│       ├── Country_classification.py
+│       ├── NOAA_atmos_co2.py
+│       ├── Renew_eng_consumption.py
+│       ├── gistemp_fetch.py
+│       └── world_bank_Precipitation.py
+│
+├── visuals/
+│
+├── test.ipynb
 │
 ├── requirements.txt
 │
 ├── README.md
 │
+├── LICENSE
+│
 └── .gitignore
 ```
-
 ---
 
 ## 📂 Datasets
