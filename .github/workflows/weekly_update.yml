@@ -1,4 +1,4 @@
-```yaml
+
 name: Weekly Climate Data Update
 
 on:
@@ -42,4 +42,3 @@ jobs:
             git commit -m "Automated weekly climate data update"
             git push
           )
-```
