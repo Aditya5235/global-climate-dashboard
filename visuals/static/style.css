@@ -1586,15 +1586,16 @@ body::before {
 }
 /* Tablets */
 @media (max-width: 768px) {
-    .update-badge {
+    .last-update-badge{
         width: 210px;
         min-height: 50px;
     }
 }
 
 /* Mobile phones */
-@media (max-width: 600px) {
-    .update-badge {
+@media (max-width: 950px) {
+    .last-update-badge{
         display: none;
+         
     }
 }
