@@ -32,7 +32,7 @@ jobs:
 
       - name: Run Data Update
         run: |
-          python update_data.py
+          python update_data_eda.py
 
       - name: Commit Changes
         run: |
