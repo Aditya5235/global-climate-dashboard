@@ -1,17 +1,4 @@
 {
-<<<<<<< HEAD
-    "last_updated": "02 December 2026, 06:49 PM",
+    "last_updated": "02 December 2026, 07:37 PM",
     "timezone": "Asia/Kolkata"
-=======
-    "last_updated": "02 December 2026, 12:35 PM",
-    "timezone": "Asia/Kolkata",
-    "updated_datasets": [
-        "CO2 emissions",
-        "Atmospheric CO2",
-        "Renewable energy",
-        "Temperature anomaly",
-        "Precipitation",
-        "Country classification"
-    ]
->>>>>>> 031d6145809f600555cae7d2cf797e78b724db9c
 }

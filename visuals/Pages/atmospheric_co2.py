@@ -29,9 +29,9 @@ METADATA_PATH = RAW_DIR / "metadata.json"
 
 def get_last_updated():
 
-    # print("Project root:", ROOT_DIR)
-    # print("Metadata location:", METADATA_PATH)
-    # print("File exists:", METADATA_PATH.exists())
+    print("Project root:", ROOT_DIR)
+    print("Metadata location:", METADATA_PATH)
+    print("File exists:", METADATA_PATH.exists())
 
     if not METADATA_PATH.exists():
         return "Not available"
@@ -47,6 +47,14 @@ def get_last_updated():
 
 
 LAST_UPDATED = get_last_updated()
+
+print("Metadata path:", METADATA_PATH)
+print("File exists:", METADATA_PATH.exists())
+
+with open(METADATA_PATH, "r", encoding="utf-8") as f:
+    print("Metadata content:", json.load(f))
+
+print("LAST_UPDATED:", LAST_UPDATED)
  
 
 

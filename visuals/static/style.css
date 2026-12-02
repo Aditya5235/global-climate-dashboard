@@ -1584,3 +1584,17 @@ body::before {
         min-height: 0;
     }
 }
+/* Tablets */
+@media (max-width: 768px) {
+    .update-badge {
+        width: 210px;
+        min-height: 50px;
+    }
+}
+
+/* Mobile phones */
+@media (max-width: 600px) {
+    .update-badge {
+        display: none;
+    }
+}
