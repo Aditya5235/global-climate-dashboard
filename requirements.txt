@@ -1,8 +1,8 @@
-dash 
-plotly  
-pandas 
-numpy 
-Requests 
+dash
+plotly
+pandas
+numpy
+requests
 pyarrow
 gunicorn
 scipy
@@ -11,6 +11,3 @@ ipykernel
 matplotlib
 seaborn
 pycountry
-pathlib
-json
-math
