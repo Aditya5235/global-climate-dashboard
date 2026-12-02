@@ -440,6 +440,36 @@ body::before {
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 12px 28px rgba(0, 22, 33, 0.12);
 }
 
+/* Last Updated Badge */
+.last-updated {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 14px;
+    margin: 12px 0 18px;
+    border: 1px solid rgba(85, 214, 165, 0.25);
+    border-radius: 20px;
+    background: rgba(85, 214, 165, 0.07);
+}
+
+.update-indicator {
+    color: #55D6A5;
+    font-size: 9px;
+}
+
+.update-label {
+    color: #AFC5C8;
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.update-date {
+    color: #EAF4F4;
+    font-size: 11px;
+    font-weight: 600;
+}
+
 /* =========================================================
    INTRODUCTION — hidden to match the reference snapshot
    ========================================================= */

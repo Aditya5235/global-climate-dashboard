@@ -6,6 +6,7 @@ computes all KPIs, charts, and findings from those files at application start.
 
 from pathlib import Path
 import math
+from datetime import datetime
 
 import dash
 from dash import Input, Output, callback, dcc, html, register_page
@@ -994,6 +995,49 @@ layout = html.Div(
             ],
             className="header",
         ),
+
+# layout = html.Div(
+#     [
+#         # 1. HEADER
+#         html.Header(
+#             [
+#                 html.H1(
+#                     "GLOBAL CLIMATE & SUSTAINABILITY DASHBOARD",
+#                     className="main-title",
+#                 ),
+
+#                 html.P(
+#                     "Understanding climate change, emissions "
+#                     "and the global energy transition",
+#                     className="main-subtitle",
+#                 ),
+
+#                 # Last Updated
+#                 html.Div(
+#                     [
+#                         html.Span("●", className="update-indicator"),
+#                         html.Span("Last Updated", className="update-label"),
+#                         html.Span(
+#                             datetime.now().strftime("%d %b %Y"),
+#                             className="update-date",
+#                         ),
+#                     ],
+#                     className="last-updated",
+#                 ),
+
+#                 html.Nav(
+#                     [
+#                         dcc.Link("Overview", href="/", className="nav-link active"),
+#                         dcc.Link("Temperature", href="/temperature", className="nav-link"),
+#                         dcc.Link("Atmospheric CO₂", href="/co2", className="nav-link"),
+#                         dcc.Link("CO₂ Emissions", href="/emissions", className="nav-link"),
+#                         dcc.Link("Renewable Energy", href="/renewable-energy", className="nav-link"),
+#                     ],
+#                     className="navigation",
+#                 ),
+#             ],
+#             className="header",
+#         ),
 
         # 2. MAIN QUESTION (retained; hidden by the existing CSS treatment)
         html.Section(
