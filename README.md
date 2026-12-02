@@ -6,6 +6,8 @@ The project uses Python, Plotly and Dash to transform multiple climate datasets 
 
 The objective is to understand how the global climate and energy system has evolved over time and explore relationships between human activities, energy consumption and climate change.
 
+Live dashboard : https://global-climate-dashboard.onrender.com/renewable-energy
+
 ---
 
 ## 🚀 Project Overview
