@@ -13,7 +13,7 @@ def get_precipitation( ):
        
        url = (f"https://api.worldbank.org/v2/country/all/indicator/AG.LND.PRCP.MM?format=json&per_page=20000&page={page}")
 
-       r = requests.get(url , timeout = 5).json()
+       r = requests.get(url , timeout = 60).json()
     
        
 

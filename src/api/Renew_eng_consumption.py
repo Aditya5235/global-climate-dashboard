@@ -14,7 +14,7 @@ def renew_eng_consum( ):
     print('Processing request...')
     while True:
         url = (f'https://api.worldbank.org/v2/country/ALL/indicator/EG.FEC.RNEW.ZS?format=json&per_page=2000&page={page}')
-        r = requests.get(url , timeout = 20).json()
+        r = requests.get(url , timeout = 60).json()
         
         total_pages = r[0]['pages']
 

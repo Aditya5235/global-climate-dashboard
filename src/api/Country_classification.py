@@ -7,7 +7,7 @@ def get_country_classification():
     Returns a dataframe: Country_code, is_aggregate (bool), region
     """
     url = "https://api.worldbank.org/v2/country?format=json&per_page=400"
-    resp = requests.get(url, timeout=30)
+    resp = requests.get(url, timeout=60)
     resp.raise_for_status()
     _, records = resp.json()
 

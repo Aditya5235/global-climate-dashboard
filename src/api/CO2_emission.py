@@ -11,7 +11,7 @@ def co2_emission():
     # fatching Total Co2 emission
     url = (f"https://api.worldbank.org/v2/country/all/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&per_page=20000")
     meta_url = (f'https://api.worldbank.org/v2/indicator/EN.GHG.CO2.MT.CE.AR5?format=json')
-    response = requests.get(url , timeout = 20)
+    response = requests.get(url , timeout = 60)
     meta_response = requests.get(meta_url)
 
     raw = response.json()
