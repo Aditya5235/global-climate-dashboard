@@ -11,6 +11,42 @@ import pandas as pd
 import plotly.graph_objects as go
 from dash import dcc, html, register_page
 
+# =========================================================
+# LAST UPDATED DATE
+# =========================================================
+
+import json
+
+ROOT_DIR = Path(__file__).resolve().parents[2]
+ 
+RAW_DIR = ROOT_DIR / "data" / "raw"
+
+# RAW_DIR = PROJECT_ROOT / "data" / "raw"
+METADATA_PATH = RAW_DIR / "metadata.json"
+
+
+def get_last_updated():
+
+    # print("Project root:", ROOT_DIR)
+    # print("Metadata location:", METADATA_PATH)
+    # print("File exists:", METADATA_PATH.exists())
+
+    if not METADATA_PATH.exists():
+        return "Not available"
+
+    try:
+        with open(METADATA_PATH, "r", encoding="utf-8") as file:
+            metadata = json.load(file)
+
+        return metadata.get("last_updated", "Not available")
+
+    except (json.JSONDecodeError, OSError):
+        return "Not available"
+
+
+LAST_UPDATED = get_last_updated()
+
+
 
 # ---------------------------------------------------------------------------
 # DATA LOADING AND VALIDATION
@@ -255,6 +291,13 @@ layout = html.Div([
     html.Header([
         html.H1("GLOBAL CLIMATE & SUSTAINABILITY DASHBOARD", className="main-title"),
         html.P("Understanding climate change, emissions and the global energy transition", className="main-subtitle"),
+        html.Div(
+            [
+                html.Span("LAST UPDATED", className="update-label"),
+                html.Span(LAST_UPDATED, className="update-date"),
+            ],
+            className="last-update-badge",
+        ),
         html.Nav([
             dcc.Link("Overview", href="/", className="nav-link"),
             dcc.Link("Temperature", href="/temperature", className="nav-link"),
