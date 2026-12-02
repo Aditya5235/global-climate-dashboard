@@ -10,6 +10,7 @@ import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
 from dash import dcc, html, register_page
+from datetime import datetime
 
 
 
@@ -29,21 +30,24 @@ METADATA_PATH = RAW_DIR / "metadata.json"
 
 def get_last_updated():
 
-    print("Project root:", ROOT_DIR)
-    print("Metadata location:", METADATA_PATH)
-    print("File exists:", METADATA_PATH.exists())
-
-    if not METADATA_PATH.exists():
-        return "Not available"
-
     try:
         with open(METADATA_PATH, "r", encoding="utf-8") as file:
             metadata = json.load(file)
 
-        return metadata.get("last_updated", "Not available")
+        update_date = metadata.get("last_updated")
 
-    except (json.JSONDecodeError, OSError):
-        return "Not available"
+        if update_date:
+            parsed_date = datetime.strptime(
+                update_date,
+                "%d %B %Y, %I:%M %p"
+            )
+
+            return parsed_date.strftime("%d %b %Y, %I:%M %p")
+
+    except Exception as e:
+        print(f"Metadata Error: {e}")
+
+    return "Not available"
 
 
 LAST_UPDATED = get_last_updated()
