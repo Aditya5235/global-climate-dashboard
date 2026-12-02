@@ -32,7 +32,7 @@ jobs:
 
       - name: Run Data Update
         run: |
-          python -m src.api.update_data
+          python update_data.py
 
       - name: Commit Changes
         run: |
