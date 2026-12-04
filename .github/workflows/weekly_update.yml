@@ -24,7 +24,12 @@ jobs:
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: '3.14.3'
+
+      - name: Check Python Version
+        run: |
+          python --version
+          python -c "import sys; print(sys.executable)"            
 
       - name: Install Dependencies
         run: |
