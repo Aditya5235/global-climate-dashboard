@@ -127,6 +127,7 @@ Explores renewable energy adoption across countries and its development over tim
 
 ## Project Architecture Diagram
 
+```mermaid
 flowchart TD
 
     A["🌍 Data Sources"]
@@ -175,7 +176,7 @@ flowchart TD
     N --> O["Render Deployment"]
     O --> P["End Users"]
 
-
+ ```
 
 
 ## 📁 Project Structure
