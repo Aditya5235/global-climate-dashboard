@@ -125,6 +125,59 @@ Explores renewable energy adoption across countries and its development over tim
 
 ---
 
+## Project Architecture Diagram
+
+flowchart TD
+
+    A["🌍 Data Sources"]
+
+    A1["NASA GISTEMP<br/>Temperature Anomalies"]
+    A2["NOAA<br/>Atmospheric CO₂"]
+    A3["CO₂ Emissions Dataset"]
+    A4["Renewable Energy Dataset"]
+
+    A --> A1
+    A --> A2
+    A --> A3
+    A --> A4
+
+    B["Python Data Pipeline"]
+
+    A1 --> B
+    A2 --> B
+    A3 --> B
+    A4 --> B
+
+    B --> C["Data Cleaning & Processing"]
+    C --> D["Exploratory Data Analysis"]
+    D --> E["Processed Data Storage<br/>Parquet Files"]
+
+    F["GitHub Actions<br/>Scheduled Workflow"] -.-> B
+    F --> G["Update Metadata<br/>Last Updated Timestamp"]
+
+    E --> H["Dash Application"]
+    G --> H
+
+    subgraph Application["Dashboard Application"]
+        H --> I["Overview"]
+        H --> J["Temperature Analysis"]
+        H --> K["Atmospheric CO₂ Analysis"]
+        H --> L["CO₂ Emissions Analysis"]
+        H --> M["Renewable Energy Analysis"]
+    end
+
+    I --> N["Plotly Interactive Visualizations"]
+    J --> N
+    K --> N
+    L --> N
+    M --> N
+
+    N --> O["Render Deployment"]
+    O --> P["End Users"]
+
+
+
+
 ## 📁 Project Structure
 
 ```text
