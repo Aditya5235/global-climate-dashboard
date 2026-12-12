@@ -1,15 +1,14 @@
 {
-    "last_updated": "04 December 2026, 11:56 PM",
+    "last_updated": "12 December 2026, 06:19 PM",
     "timezone": "Asia/Kolkata",
-    "last_attempted": "12 December 2026, 05:59 PM",
-    "status": "partial_success",
+    "last_attempted": "12 December 2026, 06:19 PM",
+    "status": "success",
     "successful_notebooks": [
         "CO2_emission.ipynb",
         "gistemp.ipynb",
         "NOAA Mauna Loa Atmospheric CO\u2082.ipynb",
-        "Precipation.ipynb"
-    ],
-    "failed_notebooks": [
+        "Precipation.ipynb",
         "Renew_eng_consumption.ipynb"
-    ]
+    ],
+    "failed_notebooks": []
 }

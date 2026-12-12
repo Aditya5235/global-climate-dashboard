@@ -16,7 +16,7 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
 
     steps:
       - name: Checkout Repository
@@ -40,29 +40,33 @@ jobs:
 
       - name: Run Data Update with Retry
         run: |
-          for attempt in 1 2 3; do
+          DELAYS=(5 10 20)
 
-            echo "Starting update attempt $attempt of 3"
+          for attempt in 1 2 3 4; do
+
+            echo "Starting update attempt $attempt of 4"
 
             if python update_data_eda.py; then
               echo "Data update completed successfully."
               exit 0
             fi
 
-            echo "Data update failed on attempt $attempt."
+            echo "Update attempt $attempt failed."
 
-            if [ "$attempt" -lt 3 ]; then
-              WAIT_TIME=$((attempt * 120))
-              echo "Retrying in $WAIT_TIME seconds..."
-              sleep $WAIT_TIME
+            if [ "$attempt" -le 3 ]; then
+              WAIT_TIME=${DELAYS[$((attempt-1))]}
+
+              echo "Retrying after $WAIT_TIME minutes..."
+              sleep $((WAIT_TIME * 60))
             fi
 
           done
 
-          echo "All update attempts failed."
+          echo "All 4 update attempts failed."
           exit 1
 
       - name: Commit Changes
+        if: success()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

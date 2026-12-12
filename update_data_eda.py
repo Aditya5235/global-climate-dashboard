@@ -171,3 +171,6 @@ if __name__ == "__main__":
     update_metadata(results)
 
     print("\nPipeline execution finished.")
+
+    if results["failed"]:
+        sys.exit(1)
