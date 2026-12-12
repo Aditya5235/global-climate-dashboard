@@ -16,6 +16,7 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
 
     steps:
       - name: Checkout Repository
@@ -30,15 +31,36 @@ jobs:
       - name: Check Python Version
         run: |
           python --version
-          python -c "import sys; print(sys.executable)"            
+          python -c "import sys; print(sys.executable)"
 
       - name: Install Dependencies
         run: |
+          python -m pip install --upgrade pip
           python -m pip install -r requirements.txt
 
-      - name: Run Data Update
+      - name: Run Data Update with Retry
         run: |
-          python update_data_eda.py
+          for attempt in 1 2 3; do
+
+            echo "Starting update attempt $attempt of 3"
+
+            if python update_data_eda.py; then
+              echo "Data update completed successfully."
+              exit 0
+            fi
+
+            echo "Data update failed on attempt $attempt."
+
+            if [ "$attempt" -lt 3 ]; then
+              WAIT_TIME=$((attempt * 120))
+              echo "Retrying in $WAIT_TIME seconds..."
+              sleep $WAIT_TIME
+            fi
+
+          done
+
+          echo "All update attempts failed."
+          exit 1
 
       - name: Commit Changes
         run: |
@@ -51,4 +73,3 @@ jobs:
             git commit -m "Automated weekly climate data update"
             git push
           )
- 
