@@ -5,7 +5,6 @@
     "status": "success",
     "successful_notebooks": [
         "CO2_emission.ipynb",
-        "gistemp.ipynb",
         "NOAA Mauna Loa Atmospheric CO\u2082.ipynb",
         "Precipation.ipynb",
         "Renew_eng_consumption.ipynb"
